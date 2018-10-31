@@ -18,4 +18,4 @@ As a result a good rule of thumb is to **have your area of interest be roughly a
 
 ###### Exploiting illustrations
 
-If you had a real nice illustration that is in itself a closed form ([like any of these](https://undraw.co/illustrations))
+If you had a real nice illustration that is in itself a closed form ([like any of these](https://undraw.co/illustrations)) you should actually set `ScaleImageCropped=` to `false` to not have anything cut off and make the whole picture fit into your screen. This can also be a very nice effect.
