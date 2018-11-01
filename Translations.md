@@ -6,25 +6,25 @@ Sugar will by default decide based on your system locale what language to use fo
 
 All translations accept any `string` as a value although it is recommended to keep it short and easy to understand. You can get all funny and crazy here.
 
-`HeaderText=` is optional and needs to be set manually if desired. It appears in prominent size right above the clock. Can be left empty to only show the clock.  
+- `HeaderText=` is optional and needs to be set manually if desired. It appears in prominent size right above the clock. Can be left empty to only show the clock.  
 
-`TranslateUsernamePlaceholder=` The placeholder text for the user name input field.  
+- `TranslateUsernamePlaceholder=` The placeholder text for the user name input field.  
 Defaults to `"User name"`.  
 
-`TranslatePasswordPlaceholder=` The placeholder text for the password input field.  
+- `TranslatePasswordPlaceholder=` The placeholder text for the password input field.  
 Defaults to `"Password"`.  
 
-`TranslateShowPassword=` needs to be *manually* translated. Refers to the label for the check box that controls whether to show or hide the password.  
+- `TranslateShowPassword=` needs to be *manually* translated. Refers to the label for the check box that controls whether to show or hide the password.  
 Defaults to `"Show Password"` in English language.  
 
-`TranslateLoginFailed=` The error message that is shown when the user name and password combination is not accepted by the system resulting in the login failing.  
+- `TranslateLoginFailed=` The error message that is shown when the user name and password combination is not accepted by the system resulting in the login failing.  
 Defaults to `"Login failed"`.  
 
-`TranslateLogin=` The text for the login button.  
+- `TranslateLogin=` The text for the login button.  
 Defaults to `"Login"`.  
 
-`TranslateSession=` refers to the text in front of the actual selectable session.  
+- `TranslateSession=` refers to the text in front of the actual selectable session.  
 Defaults to `"Session:"`  
 
-`TranslateSuspend=`, `TranslateReboot=` and `TranslateShutdown=` translate the corresponding label for the power buttons.  
+- `TranslateSuspend=`, `TranslateReboot=` and `TranslateShutdown=` translate the corresponding label for the power buttons.  
 These default to their English wording as it appears in each variable.
