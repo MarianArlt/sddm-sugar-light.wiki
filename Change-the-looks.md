@@ -11,7 +11,7 @@ When choosing your background make sure to [optimize](https://github.com/MarianA
 
 - Usually your screen will be wider than it is high. Sugar hands forty percent of the screens width to the interface and the rest to the background. This results in the background being *roughly a square* on most wide screens.  
 Why is this of interest you say?  
-By default Sugar has `ScaleImageCropped=` set to `true`. This will make your picture fill proportionally into the mentioned sixty percent of your screens width and crop everything off that results out of bounds. So in most cases using a landscape oriented image the excess will get cut off equally on its sides and a portrait oriented image will get cut off equally on its top and bottom.  
+By default Sugar has `ScaleImageCropped=` set to `true`. This will make your picture fill proportionally into the remaining sixty percent of your screens width and crop everything off that results out of bounds. So in most cases using a landscape oriented image the excess will get cut off equally on its sides and a portrait oriented image will get cut off equally on its top and bottom.  
 Thus a good rule of thumb is to **have your area of interest be roughly a square in the center of the image**.
 
 - On the contrary if you change `ScaleImageCropped=` to `false` the picture will make sure to fit itself into your screen even if this means that there may be white space left over. Using a landscape oriented image this will mean whitespace on top and bottom and vice versa if using a portrait oriented image it will result in extra whitespace on the sides. This will visually throw off the design of the theme with most image material with one exception:
