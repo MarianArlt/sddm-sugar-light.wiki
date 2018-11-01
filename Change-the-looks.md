@@ -19,3 +19,19 @@ Thus a good rule of thumb is to **have your area of interest be roughly a square
 ###### Exploiting illustrations
 
 If you had a real nice illustration that is in itself a closed form ([like any of these](https://undraw.co/illustrations)) you should actually set `ScaleImageCropped=` to `false` to not have anything cut off and make the whole picture fit into your screen. This can also be a very nice effect. The theme comes with one of these illustrations so you can try it out right away.
+
+### The interface elements
+
+###### Overall color scheme
+
+`ThemeColor=` is pretty straight forward. It will change the default color used for all elements in the interface when not active or hovered. The actual colors of hover and focus states are variations of this. The provided value must be a string containing a HEX color value such as `"#AA33FF"` or a SVG color after the [SVG naming conventions supported by Qt5](http://doc.qt.io/qt-5/qml-color.html#svg-color-reference).  
+
+`LoginHoverColor=` will independently set a color for when you hover or give keyboard focus (TAB) to the login button. It's a good idea to **make this a contrasting color** to your before set theme color. Same rules apply as for ThemeColor.
+
+###### Layout and controls
+
+`ScreenPadding=` is also quite verbose as it lets you reserve a white space around your whole screen. The default is `0`, no white space at all. If you let this empty it will create a pre-defined value that is default to the Qt Quick component that is used for this. The value can be any positive `integer`.  
+
+`RoundCorners=` will—guess what—round the corners of the user name and password input field and the login button. Can be left empty if you just want sharp clean rectangles. The value can be any positive `integer` but will activate anti-aliasing on the effected elements which in turn can appear more blurry than with sharp corners.  
+
+`Font=` will change the default system font selected by SDDM. This refers to the name of the font-family as in `"Noto Sans"` or `"DejaVu Serif"`. It is your responsibility to make sure that the font is available to the X root user. Please refer to the [Arch wiki](https://wiki.archlinux.org/index.php/fonts#Manual_installation) if in doubt. Value must be a `string` with the font family name matching exactly that of the fonts internals.
