@@ -36,4 +36,4 @@ If you had a real nice illustration that is in itself a closed form ([like any o
 
 `Font=` will change the default system font selected by SDDM. This refers to the name of the font-family as in `"Noto Sans"` or `"DejaVu Serif"`. It is your responsibility to make sure that the font is available to the X root user. Please refer to the [Arch wiki](https://wiki.archlinux.org/index.php/fonts#Manual_installation) if in doubt. Value must be a `string` with the font family name matching exactly that of the fonts internals.
 
-`FontSize=` accepts any positive `integer` and should usually be somewhere in between 10 and 20 depending on your screen resolution since it sets the fonts in points rather than in pixel. This variable should only be given a fixed value if you have problems reading the interface because of very small typography.
+`FontSize=` accepts any positive `integer` and should usually be somewhere in between `10` and `20` depending on your screen resolution since it sets the fonts in points rather than in pixel. This variable should only be given a fixed value if you have problems reading the interface because of very small typography.
