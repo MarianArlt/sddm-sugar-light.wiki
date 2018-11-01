@@ -11,6 +11,8 @@ $ sudo nano /usr/share/sddm/themes/sugar-light/theme.conf
 ```
 Wrap `string` values in double quotes `"my awesome-string"` and make sure not to delete any boolean value from the configuration file to ensure proper functionality.
 
+### Index
+
 This Wiki consists of detailed explanations for every variable found in the `theme.config` of Sugar Light. You can select one of the following links, which appear in order as they do in the file, to jump directly to its definition or browse the categories in the side bar to the right of this article.  
 
 - [`Background=`](https://github.com/MarianArlt/sddm-sugar-light/wiki/Change-the-looks#the-background)
