@@ -3,7 +3,7 @@
 ### The background
 
 One of the most common customizations in any theme is probably the background image. Sugar supports [any file format supported by Qt5](http://doc.qt.io/qt-5/qtimageformats-index.html). This includes but is not limited to `JPEG`, `PNG`, `GIF`, `BMP` and `TIFF`. Transparency is fully supported.  
-When choosing your background make sure to [optimize](https://github.com/MarianArlt/sddm-sugar-light/wiki/How-to-optimize) it if your system is on the lower end. The value must be a *case sensitive* `string` matching exactly the name of your file provided. It can actually be a path as well.
+When choosing your `Background=` make sure to [optimize](https://github.com/MarianArlt/sddm-sugar-light/wiki/How-to-optimize) it if your system is on the lower end. The value must be a *case sensitive* `string` matching exactly the name of your file provided in the root directory if the theme. It can actually be a path as well.
 
 ###### Considerations
 
