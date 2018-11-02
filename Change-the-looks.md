@@ -27,7 +27,7 @@ If you had a real nice illustration that is in itself a closed form ([like any o
 
 - `ThemeColor=` is pretty straight forward. It will change the default color used for all elements in the interface when not active or hovered. The actual colors of hover and focus states are variations of this. The provided value must be a string containing a HEX color value such as `"#AA33FF"` or a SVG color after the [SVG naming conventions supported by Qt5](http://doc.qt.io/qt-5/qml-color.html#svg-color-reference).  
 
-- `LoginHoverColor=` will independently set a color for when you hover or give keyboard focus (TAB) to the login button. It's a good idea to **make this a contrasting color** to your before set theme color. Same rules apply as for ThemeColor.
+- `AccentColor=` will independently set a color for when you hover or give keyboard focus (TAB) to the different interface elements. It's a good idea to **make this a contrasting color** to your before set theme color. Same rules apply as for ThemeColor.
 
 ###### Layout and controls
 
