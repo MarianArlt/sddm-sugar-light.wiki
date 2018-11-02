@@ -20,7 +20,7 @@ This Wiki consists of detailed explanations for every variable found in the `the
 - [`ScreenWidth=`](https://github.com/MarianArlt/sddm-sugar-light/wiki/How-to-optimize#mind-your-actual-resolution)
 - [`ScreenHeight=`](https://github.com/MarianArlt/sddm-sugar-light/wiki/How-to-optimize#mind-your-actual-resolution)
 - [`ThemeColor=`](https://github.com/MarianArlt/sddm-sugar-light/wiki/Change-the-looks#overall-color-scheme)
-- [`LoginHoverColor=`](https://github.com/MarianArlt/sddm-sugar-light/wiki/Change-the-looks#overall-color-scheme)
+- [`AccentColor=`](https://github.com/MarianArlt/sddm-sugar-light/wiki/Change-the-looks#overall-color-scheme)
 - [`RoundCorners=`](https://github.com/MarianArlt/sddm-sugar-light/wiki/Change-the-looks#layout-and-controls)
 - [`ScreenPadding=`](https://github.com/MarianArlt/sddm-sugar-light/wiki/Change-the-looks#layout-and-controls)
 - [`Font=`](https://github.com/MarianArlt/sddm-sugar-light/wiki/Change-the-looks#layout-and-controls)
